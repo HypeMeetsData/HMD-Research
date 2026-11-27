@@ -1,0 +1,4 @@
+HMD Publisher GitHub API test
+Repository: HypeMeetsData/HMD-Research
+Status: TEST ONLY
+Public publication receipt: FALSE
